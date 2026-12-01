@@ -1,0 +1,17 @@
+# Traitement de données et visualisations
+pandas>=2.0.0
+plotly>=5.18.0
+matplotlib>=3.8.0
+
+# Framework Agentique et MCP
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-openai>=0.1.0
+langgraph>=0.1.0
+mcp>=1.0.0
+langchain-mcp-adapters>=0.1.0
+
+# Interface Web et Réseau
+streamlit>=1.35.0
+requests>=2.31.0
+nest-asyncio>=1.6.0
